@@ -1,7 +1,7 @@
 ---
 title: "betaDelta: Session"
 author: "Ivan Jacob Agaloos Pesigan"
-date: "2026-12-08 02:26:51 UTC"
+date: "2026-12-08 04:14:43 UTC"
 output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{betaDelta: Session}
@@ -483,7 +483,7 @@ utils::installed.packages()[, c("Package", "Version")]
 #> Socket(s):                               1
 #> Stepping:                                0
 #> Frequency boost:                         enabled
-#> CPU(s) scaling MHz:                      49%
+#> CPU(s) scaling MHz:                      71%
 #> CPU max MHz:                             5060.9761
 #> CPU min MHz:                             1219.5129
 #> BogoMIPS:                                4990.76
@@ -521,7 +521,7 @@ utils::installed.packages()[, c("Package", "Version")]
 
 ```
 #>                total        used        free      shared  buff/cache   available
-#> Mem:            44Gi       2.9Gi        21Gi        12Mi        20Gi        41Gi
-#> Swap:           22Gi       800Ki        22Gi
-#> Total:          66Gi       2.9Gi        44Gi
+#> Mem:            44Gi        28Gi       1.6Gi        13Mi        15Gi        16Gi
+#> Swap:           22Gi       732Ki        22Gi
+#> Total:          66Gi        28Gi        24Gi
 ```
