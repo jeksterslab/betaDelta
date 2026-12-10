@@ -48,10 +48,12 @@
 #' @param std_x Logical vector.
 #'   Standardize each regressor.
 #' @noRd
-.BetaDelta <- function(lm_process,
-                       type,
-                       std_y = TRUE,
-                       std_x = rep(x = TRUE, times = lm_process$p)) {
+.BetaDelta <- function(
+  lm_process,
+  type,
+  std_y = TRUE,
+  std_x = rep(x = TRUE, times = lm_process$p)
+) {
   gamma <- .Gamma(
     object = lm_process,
     type = type

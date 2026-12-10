@@ -13,8 +13,10 @@
 #' @family Beta Delta Method Functions
 #' @keywords betaDelta ci internal
 #' @noRd
-.ESDeltaCI <- function(object,
-                       alpha = NULL) {
+.ESDeltaCI <- function(
+  object,
+  alpha = NULL
+) {
   if (is.null(x = alpha)) {
     alpha <- object$args$alpha
   }

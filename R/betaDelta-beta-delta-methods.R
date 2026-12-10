@@ -37,10 +37,12 @@
 #'
 #' @keywords methods
 #' @export
-print.betadelta <- function(x,
-                            alpha = NULL,
-                            digits = 4,
-                            ...) {
+print.betadelta <- function(
+  x,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   print.summary.betadelta(
     x = summary.betadelta(
       object = x,
@@ -101,10 +103,12 @@ print.betadelta <- function(x,
 #'
 #' @keywords methods
 #' @export
-summary.betadelta <- function(object,
-                              alpha = NULL,
-                              digits = 4,
-                              ...) {
+summary.betadelta <- function(
+  object,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   ci <- .BetaCI(
     object = object,
     alpha = alpha
@@ -136,8 +140,10 @@ summary.betadelta <- function(object,
 #' @noRd
 #' @keywords internal
 #' @exportS3Method print summary.betadelta
-print.summary.betadelta <- function(x,
-                                    ...) {
+print.summary.betadelta <- function(
+  x,
+  ...
+) {
   print_summary <- attr(
     x = x,
     which = "print_summary"
@@ -186,8 +192,10 @@ print.summary.betadelta <- function(x,
 #'
 #' @keywords methods
 #' @export
-vcov.betadelta <- function(object,
-                           ...) {
+vcov.betadelta <- function(
+  object,
+  ...
+) {
   object$vcov
 }
 
@@ -218,8 +226,10 @@ vcov.betadelta <- function(object,
 #'
 #' @keywords methods
 #' @export
-coef.betadelta <- function(object,
-                           ...) {
+coef.betadelta <- function(
+  object,
+  ...
+) {
   object$est
 }
 
@@ -257,10 +267,12 @@ coef.betadelta <- function(object,
 #'
 #' @keywords methods
 #' @export
-confint.betadelta <- function(object,
-                              parm = NULL,
-                              level = 0.95,
-                              ...) {
+confint.betadelta <- function(
+  object,
+  parm = NULL,
+  level = 0.95,
+  ...
+) {
   if (is.null(x = parm)) {
     parm <- seq_along(
       along.with = object$est

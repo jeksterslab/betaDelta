@@ -9,8 +9,10 @@
 #' @family Beta Delta Method Functions
 #' @keywords betaDelta internal
 #' @noRd
-.CheckDelta <- function(object,
-                        p_min = 1) {
+.CheckDelta <- function(
+  object,
+  p_min = 1
+) {
   stopifnot(
     inherits(
       x = object,

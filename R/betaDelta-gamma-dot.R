@@ -14,8 +14,10 @@
 #' @family Beta Delta Method Functions
 #' @keywords betaDelta gamma internal
 #' @noRd
-.Gamma <- function(object,
-                   type) {
+.Gamma <- function(
+  object,
+  type
+) {
   if (type == "adf") {
     gammacapmvn_consistent <- .GammaN(
       sigmacap = object$sigmacap_consistent,

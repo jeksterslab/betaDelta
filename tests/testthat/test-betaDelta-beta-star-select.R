@@ -1,8 +1,7 @@
 ## ---- test-betaDelta-beta-star-select
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
 

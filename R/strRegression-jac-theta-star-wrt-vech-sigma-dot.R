@@ -34,12 +34,14 @@
 #' @family Structure of Regression Functions
 #' @keywords strRegression internal
 #' @noRd
-.JacThetaStarWRTVechSigma <- function(beta,
-                                      sigmay,
-                                      sigmax,
-                                      invsigmacapx,
-                                      p,
-                                      k) {
+.JacThetaStarWRTVechSigma <- function(
+  beta,
+  sigmay,
+  sigmax,
+  invsigmacapx,
+  p,
+  k
+) {
   u_k <- 0.5 * k * (k + 1)
   diags <- .DiagofVech(
     x = seq_len(length.out = u_k),

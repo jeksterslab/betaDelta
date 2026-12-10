@@ -32,12 +32,14 @@
 #' @family Beta Delta Method Functions
 #' @keywords betaDelta internal
 #' @noRd
-.ESDelta <- function(object,
-                     jcap,
-                     est,
-                     alpha,
-                     fun,
-                     call) {
+.ESDelta <- function(
+  object,
+  jcap,
+  est,
+  alpha,
+  fun,
+  call
+) {
   lm_process <- object$lm_process
   jcap <- jcap %*% solve(
     a = .JacVechSigmaWRTThetaStar(

@@ -1,9 +1,7 @@
 ## ---- test-betaDelta-p-cor-delta
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::skip_on_cran()
     message(text)
 
@@ -32,15 +30,18 @@ lapply(
       desc = paste(text, "estimates"),
       code = {
         ref <- (function() {
-          sapply(X = 1:3, FUN = function(j) {
-            z <- as.matrix(x = df[paste0("x", setdiff(x = 1:3, y = j))])
-            stats::cor(
-              x = stats::resid(object = stats::lm(formula = df$y ~ z)),
-              y = stats::resid(
-                object = stats::lm(formula = df[[paste0("x", j)]] ~ z)
-              )
-            )^2
-          })
+          sapply(
+            X = 1:3,
+            FUN = function(j) {
+              z <- as.matrix(x = df[paste0("x", setdiff(x = 1:3, y = j))])
+              stats::cor(
+                x = stats::resid(object = stats::lm(formula = df$y ~ z)),
+                y = stats::resid(
+                  object = stats::lm(formula = df[[paste0("x", j)]] ~ z)
+                )
+              )^2
+            }
+          )
         })()
         for (type in c("mvn", "adf")) {
           testthat::expect_equal(
