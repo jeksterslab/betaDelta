@@ -39,10 +39,12 @@
 #'
 #' @keywords methods
 #' @export
-print.esdelta <- function(x,
-                          alpha = NULL,
-                          digits = 4,
-                          ...) {
+print.esdelta <- function(
+  x,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   print.summary.esdelta(
     x = summary.esdelta(
       object = x,
@@ -105,10 +107,12 @@ print.esdelta <- function(x,
 #'
 #' @keywords methods
 #' @export
-summary.esdelta <- function(object,
-                            alpha = NULL,
-                            digits = 4,
-                            ...) {
+summary.esdelta <- function(
+  object,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   ci <- .ESDeltaCI(
     object = object,
     alpha = alpha
@@ -173,8 +177,10 @@ summary.esdelta <- function(object,
 #'
 #' @keywords methods
 #' @export
-print.summary.esdelta <- function(x,
-                                  ...) {
+print.summary.esdelta <- function(
+  x,
+  ...
+) {
   print_summary <- attr(
     x = x,
     which = "print_summary"
@@ -238,8 +244,10 @@ print.summary.esdelta <- function(x,
 #'
 #' @keywords methods
 #' @export
-vcov.esdelta <- function(object,
-                         ...) {
+vcov.esdelta <- function(
+  object,
+  ...
+) {
   object$vcov
 }
 
@@ -273,8 +281,10 @@ vcov.esdelta <- function(object,
 #'
 #' @keywords methods
 #' @export
-coef.esdelta <- function(object,
-                         ...) {
+coef.esdelta <- function(
+  object,
+  ...
+) {
   object$est
 }
 
@@ -315,10 +325,12 @@ coef.esdelta <- function(object,
 #'
 #' @keywords methods
 #' @export
-confint.esdelta <- function(object,
-                            parm = NULL,
-                            level = 0.95,
-                            ...) {
+confint.esdelta <- function(
+  object,
+  parm = NULL,
+  level = 0.95,
+  ...
+) {
   if (is.null(x = parm)) {
     parm <- seq_along(
       along.with = object$est

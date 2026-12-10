@@ -1,8 +1,7 @@
 ## ---- test-betaDelta-es-delta-methods
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
 

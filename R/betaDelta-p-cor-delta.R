@@ -82,8 +82,10 @@
 #' @family Beta Delta Method Functions
 #' @keywords betaDelta pcor
 #' @export
-PCorDelta <- function(object,
-                      alpha = c(0.05, 0.01, 0.001)) {
+PCorDelta <- function(
+  object,
+  alpha = c(0.05, 0.01, 0.001)
+) {
   .CheckDelta(
     object = object,
     p_min = 2

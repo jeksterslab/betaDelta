@@ -75,8 +75,10 @@
 #' @family Beta Delta Method Functions
 #' @keywords betaDelta rsq
 #' @export
-RSqDelta <- function(object,
-                     alpha = c(0.05, 0.01, 0.001)) {
+RSqDelta <- function(
+  object,
+  alpha = c(0.05, 0.01, 0.001)
+) {
   .CheckDelta(object = object)
   lm_process <- object$lm_process
   jcap <- .JacRSqWRTThetaStar(

@@ -67,8 +67,10 @@
 #' @family Beta Delta Method Functions
 #' @keywords betaDelta diff
 #' @export
-DiffBetaDelta <- function(object,
-                          alpha = c(0.05, 0.01, 0.001)) {
+DiffBetaDelta <- function(
+  object,
+  alpha = c(0.05, 0.01, 0.001)
+) {
   stopifnot(
     inherits(
       x = object,

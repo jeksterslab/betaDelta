@@ -37,12 +37,14 @@
 #' @family Derivatives Functions
 #' @keywords strRegression derivatives internal
 #' @noRd
-.JacBetaStarWRTVechSigma <- function(beta,
-                                     sigmay,
-                                     sigmax,
-                                     invsigmacapx,
-                                     p,
-                                     k) {
+.JacBetaStarWRTVechSigma <- function(
+  beta,
+  sigmay,
+  sigmax,
+  invsigmacapx,
+  p,
+  k
+) {
   iden <- diag(x = p)
   dsigmax <- iden
   dinvsigmax <- iden

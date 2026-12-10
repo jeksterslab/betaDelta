@@ -1,9 +1,7 @@
 ## ---- test-betaDelta-delta-r-sq-delta
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::skip_on_cran()
     message(text)
 
@@ -33,15 +31,18 @@ lapply(
       code = {
         ref <- (function() {
           r2 <- summary(object = object)$r.squared
-          sapply(X = 1:3, FUN = function(j) {
-            r2 - summary(
-              object = stats::lm(
-                formula = df$y ~ as.matrix(
-                  x = df[paste0("x", setdiff(x = 1:3, y = j))]
+          sapply(
+            X = 1:3,
+            FUN = function(j) {
+              r2 - summary(
+                object = stats::lm(
+                  formula = df$y ~ as.matrix(
+                    x = df[paste0("x", setdiff(x = 1:3, y = j))]
+                  )
                 )
-              )
-            )$r.squared
-          })
+              )$r.squared
+            }
+          )
         })()
         for (type in c("mvn", "adf")) {
           testthat::expect_equal(

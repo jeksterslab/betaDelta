@@ -136,11 +136,13 @@
 #' @family Beta Delta Method Functions
 #' @keywords betaDelta std
 #' @export
-BetaDelta <- function(object,
-                      type = "mvn",
-                      alpha = c(0.05, 0.01, 0.001),
-                      std_y = TRUE,
-                      std_x = NULL) {
+BetaDelta <- function(
+  object,
+  type = "mvn",
+  alpha = c(0.05, 0.01, 0.001),
+  std_y = TRUE,
+  std_x = NULL
+) {
   stopifnot(
     inherits(
       x = object,
